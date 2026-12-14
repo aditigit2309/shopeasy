@@ -81,8 +81,7 @@ def product_details(request, pk):
             data =i
             break
     if not data:
-        raise Http404(f"Products with ID '{pk}' was not found")
-        # return  redirect("products:list")
+        raise Http404(f"Product with ID {pk} does not exist.")
 
         return Http404(f"Product with {pk} dose not exist")
     return render(
